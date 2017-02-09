@@ -1,4 +1,4 @@
-_The content of this document is copied from "Git Workflow" by Rob Falgout_
+_The content of this document was copied from "Git Workflow" by Rob Falgout_
 
 Some of this document is motivated by the [GitFlow](http://nvie.com/posts/a-successful-git-branching-model/) model.
 ### Adding Non-trivial Features
